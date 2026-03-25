@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: user
+  annotations:
+    github.com/project-slug: rahul-ratra/user
+spec:
+  type: other
+  lifecycle: unknown
+  owner: rahul-ratra
